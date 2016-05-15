@@ -88,11 +88,12 @@
 <div id="wrapper">
 
 <?
-	if ($adsense) {
-		require("ads-hlink.html"); 
-	} else {
-		echo '<h1><u>/!\</u> ADSENSE DESLIGADO <u>/!\</u></h1>';
-	}
+	//// Deactivated in 2016-05-15, it breaks mobile layout
+	// if ($adsense) {
+	// 	require("ads-hlink.html");
+	// } else {
+	// 	echo '<h1><u>/!\</u> ADSENSE DESLIGADO <u>/!\</u></h1>';
+	// }
 ?>
 
 <div id="main">
