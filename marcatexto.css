@@ -1,0 +1,38 @@
+/* marcatexto.css */
+
+/*#input .instrucoes { display:none; }*/
+/*#wordlist .acordo-ref { display:none; }*/
+/*#wordlist .exemplos { display:none; }*/
+
+body {
+	margin:0;
+	padding:0;
+}
+
+.ok { background-color:#88FF88; }
+/*.fac { background-color:#FFCC33; }*/
+.err { background-color:#fc6; font-weight:bold;}
+.err:hover { cursor:help; }
+
+img.animal {
+	float:right;
+	_margin-top:20px; /* IE strikes again... */
+}
+#wordlist dt {
+	font-weight:bold;
+	line-height:1.8em;
+}
+#wordlist dd {
+	font-size:85%;
+	margin-left:40px;
+	padding-left:0;
+}
+#wordlist dd p {
+	margin:0;
+	padding:0.3em 0;
+}
+#grifado-texto {
+	padding:0 40px 0 40px;
+	text-align:justify;
+/*	font-size:85%;*/
+}

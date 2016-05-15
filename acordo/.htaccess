@@ -1,0 +1,53 @@
+RewriteEngine on
+RewriteBase /acordo
+# Options FollowSymLinks  # precisava no 000webhost, no DH da pau
+
+# Some nice aliases
+RewriteRule ^alfabeto/?$        base-i
+RewriteRule ^h/?$               base-ii
+RewriteRule ^grafemas?/?$       base-iii
+RewriteRule ^sequencias?/?$     base-iv
+RewriteRule ^atonas?/?$         base-v
+RewriteRule ^nasais/?$          base-vi
+RewriteRule ^nasal/?$           base-vi
+RewriteRule ^ditongos?/?$       base-vii
+RewriteRule ^oxitonas?/?$       base-viii
+RewriteRule ^paroxitonas?/?$    base-ix
+RewriteRule ^tonicas?/?$        base-x
+RewriteRule ^proparoxitonas?/?$ base-xi
+RewriteRule ^grave/?$           base-xii
+RewriteRule ^derivadas?/?$      base-xiii
+RewriteRule ^trema/?$           base-xiv
+RewriteRule ^compostos?/?$      base-xv
+RewriteRule ^locucao/?$         base-xv
+RewriteRule ^locucoes/?$        base-xv
+RewriteRule ^encadeamentos?/?$  base-xv
+RewriteRule ^prefixos?/?$       base-xvi
+RewriteRule ^sufixos?/?$        base-xvi
+RewriteRule ^recomposicao/?$    base-xvi
+RewriteRule ^enclise/?$         base-xvii
+RewriteRule ^tmese/?$           base-xvii
+RewriteRule ^haver/?$           base-xvii
+RewriteRule ^apostrofo/?$       base-xviii
+RewriteRule ^minusculas?/?$     base-xix
+RewriteRule ^maiusculas?/?$     base-xix
+RewriteRule ^divisao/?$         base-xx
+RewriteRule ^silabas?/?$        base-xx
+RewriteRule ^assinaturas?/?$    base-xxi
+RewriteRule ^firmas?/?$         base-xxi
+
+# Convert /p3, /p3/, /3, /3/ to #p3 (TURNED OFF BY NOW)
+#
+# Note: [NE] needed to for the # char be "not escaped" to %23
+#
+# Note: Unfortunately, /acordo/base-i/p3 doesn't work without
+# the [R] flag, but then the URL changes to the ugly base-i#p3.
+# It's the way works, because I'm using anchors...
+#
+# RewriteRule ^(base-[ivx]+)/p?(\d+)/?$ $1#p$2 [NE,R]
+# RewriteRule ^([a-z-]+)/p?(\d+)/?$ $1#p$2 [NE,R]
+# RewriteRule ^([a-z-]+)/p?(\d+)/?$ ?base=$1#p$2 [NE,R]
+
+# Makes the .html optional, you can type acordo/base-xv
+RewriteRule ^(base-[ivx]+)/?$ ?base=$1
+

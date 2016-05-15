@@ -1,0 +1,74 @@
+/* acordo.css */
+
+#contents {
+	line-height:140%;
+	text-align:justify;
+/*	font-family:serif;*/
+}
+#contents h1 {
+	line-height:120%;
+	text-align:left;
+}
+#nav {
+	font-size:85%;
+}
+
+.strip { /* Contents title */
+	text-align:right;
+	font-size:120%;
+}
+
+ul.links li {
+	margin-bottom:1em;
+}
+/*------------------------------------------------------------*/
+
+.prev { font-size:125%; }
+.next { font-size:125%; float:right; }
+
+span.paragrafo,
+span.item,
+span.subitem {
+	font-weight:bold;
+	font-size:130%;
+	color:#FF8000;
+}
+span.paragrafo {
+	display:block;
+	border-top:1px solid green;
+	border-top:1px solid #FF8000;
+	padding:1em 0 0 0;
+	margin-top:1em;
+}
+.anchor {
+/*	font-size:200%;*/
+/*	float:right;*/
+	text-decoration:none;
+}
+
+blockquote.obs,
+blockquote.subitem,
+p.item,
+p.paragrafo,
+p.outro {
+	line-height:130%;
+	text-align:justify;
+	margin: 1.5em 0;
+}
+blockquote.exemplo {
+	line-height:110%;	
+}
+blockquote.obs {
+	font-style:italic;
+	_font-style:normal; /* IE hides right border when doing italic block */
+/*	background-color:#fc6;*/
+}
+
+table.letras {
+	margin:auto;
+	border-width:0;
+}
+table.letras td {
+	padding:0 1em 0 0;
+}
+
