@@ -280,3 +280,14 @@ table#boxes td,
 	margin-top:30px;
 	margin-bottom:30px;
 }
+
+/*--------------------------------------------------------------------------*/
+
+/* Small screens, center ad box */
+@media (max-width: 600px) {
+	.ads-box-image {
+		float:none;
+		width:336px;
+		margin:1.5em auto;
+	}
+}
