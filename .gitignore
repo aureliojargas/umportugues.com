@@ -1,8 +1,0 @@
-# Site update tools
-/.rsync-exclude
-/rsync*
-/diff
-/upload
-
-# Special version
-/novatec*
