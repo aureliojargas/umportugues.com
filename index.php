@@ -76,9 +76,10 @@ links:
 	$texto = trim($_POST['texto']);
 
 	// Undo the silly PHP escaping (if needed)
-	if (get_magic_quotes_gpc()) {
-		$texto = stripslashes($texto);
-	}
+	// DEACTIVATED in 2023-04-25: This function was removed in PHP 8
+	// if (get_magic_quotes_gpc()) {
+	//	$texto = stripslashes($texto);
+	// }
 	
 	if ($texto) {
 		require("marcatexto.php");
