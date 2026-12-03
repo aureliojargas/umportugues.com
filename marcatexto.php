@@ -17,7 +17,6 @@ Não existe mais hífen:
 - Exceções: água-de-colônia, arco-da-velha, cor-de-rosa, mais-que-perfeito, pé-de-meia, ao-deus-dará, à queima-roupa.
 
 DICA: Sempre colocar o \w dentro de uma lista: foo[hm][\w]+ pra pegar palavras como foom*á*gico
-TODO: ads na página de resultados, com goole mandando ads relativas ao texto corrigido!
 TODO: evitar listas negadas! sub-<espaço> casa usar [^aeiou\W]
 TODO: masculino/feminino nas exceções 
 TODO: ex/sem
@@ -1190,15 +1189,7 @@ function grifa($t)
 		$word_list_headline = "<h2>Ops!<br>Encontrei $nr_uniq palavras incorretas:</h2>";
 	}
 
-	/// AdSense xunxado
-	$adsense = True; // XXX
-	if ($adsense) {
-		$ads = file_get_contents("./ads-banner.html");
-	} else {
-		$ads = '<h1><u>/!\</u> ADSENSE DESLIGADO <u>/!\</u></h1>';
-	}
-
-	$word_list_html = "$img<div id=\"wordlist\">$word_list_headline $ads $word_list_html</div>";
+	$word_list_html = "$img<div id=\"wordlist\">$word_list_headline $word_list_html</div>";
 
 	if ($debug_text) { $word_list_html = ""; } // Hides to unpollute output
 	

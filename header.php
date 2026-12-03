@@ -50,7 +50,7 @@
 
 
 <? if ($analytics): ?>
-	<!-- AdSense tracking at Analytics -->
+	<!-- Google Analytics -->
 	<script>window.google_analytics_uacct = "UA-280222-10";</script>
 	<script type="text/javascript">
 
@@ -70,15 +70,6 @@
 	<h1><u>/!\</u> ANALYTICS DESLIGADO <u>/!\</u></h1>
 <? endif ?>
 
-<?php // AdSense Page-level ads (mobile) ?>
-<script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
-<script>
-  (adsbygoogle = window.adsbygoogle || []).push({
-    google_ad_client: "ca-pub-0009608813278754",
-    enable_page_level_ads: true
-  });
-</script>
-
 </head>
 
 <!--..........................................................................-->
@@ -86,15 +77,6 @@
 <body<?= ($debug) ? " bgcolor='#FF8000'" : "" ?>>
 
 <div id="wrapper">
-
-<?
-	//// Deactivated in 2016-05-15, it breaks mobile layout
-	// if ($adsense) {
-	// 	require("ads-hlink.html");
-	// } else {
-	// 	echo '<h1><u>/!\</u> ADSENSE DESLIGADO <u>/!\</u></h1>';
-	// }
-?>
 
 <div id="main">
 

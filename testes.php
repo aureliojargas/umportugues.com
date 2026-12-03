@@ -96,6 +96,7 @@ O autor deste site não se responsabiliza pelo uso destas informações  -->
 <!-- 05/10/2010: Adicionado favicon e meta-description (obrigado André Dias) -->
 <!-- 05/10/2010: =30 adicionado teste para "autoretrato" -->
 <li><i>05/10/2010</i> Melhorado teste #5 (I e U tônicos), que marcava "genuíno" incorretamente (obrigado Giseli Ramos)</li>
+<li><i>04/12/2026</i> Removidos todos os anúncios do site</li>
 
 
 <li><a href="<?=$twitter?>">Acompanhe ao vivo</a></li>

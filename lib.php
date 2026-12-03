@@ -3,7 +3,6 @@
 // $debug = True;
 // $debug_text = True;
 $analytics = True;
-$adsense = True;
 
 $area = ''; // index|marcatexto|acordo|testes - used in header.php
 $max_input = 20000; // Maximum textarea contents

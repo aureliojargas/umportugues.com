@@ -14,7 +14,6 @@ body {
 #wrapper {
 	max-width:700px;
 	margin:60px auto;
-	margin:30px auto; /*adsense*/
 	padding:0;
 	_padding-bottom:60px; /* IE: the margin:60px is not respected for footer */
 }
@@ -264,30 +263,4 @@ table#boxes td,
 	-webkit-border-bottom-right-radius: 8px;
 	float:none;
 	margin:-1px auto 0 auto; /* -1px to avoid gap above footer (Camino, IE) */
-}
-
-/*--------------------------------------------------------------------------*/
-
-.ads-hlink {
-	margin-bottom:30px;
-}
-.ads-box-image {
-	float:right;
-	margin-left:10px;
-	margin-bottom: 10px;
-}
-.ads-twins {
-	margin-top:30px;
-	margin-bottom:30px;
-}
-
-/*--------------------------------------------------------------------------*/
-
-/* Small screens, center ad box */
-@media (max-width: 600px) {
-	.ads-box-image {
-		float:none;
-		width:336px;
-		margin:1.5em auto;
-	}
 }

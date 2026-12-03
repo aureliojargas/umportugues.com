@@ -49,15 +49,6 @@
 		
 		if (file_exists("$base.html")) {
 			
-			// Google AdSense
-			// if ($adsense) {
-			// 	echo '<center>';
-			// 	require("../ads-banner.html"); 
-			// 	echo '</center>';
-			// } else {
-			// 	echo '<h1><u>/!\</u> ADSENSE DESLIGADO <u>/!\</u></h1>';
-			// }
-			
 			// Contents
 			include("$base.html");
 			

@@ -109,14 +109,6 @@ links:
 
 <div id="intro">
 
-<?
-	if ($adsense) {
-		require("ads-box-image.html"); 
-	} else {
-		echo '<h1><u>/!\</u> ADSENSE DESLIGADO <u>/!\</u></h1>';
-	}
-?>
-
 <h2>Bem-vindo(a)!</h2>
 
 <p>Desde 1º de janeiro de 2009 entrou em vigor no Brasil a nova grafia do português, definida pelo Acordo Ortográfico de 1990. O trema foi extinto, algumas palavras perderam acentos e as regras do hífen mudaram.</p>
@@ -148,14 +140,6 @@ links:
 
 		<p>Mas lembre-se que ainda podem existir erros de ortografia e gramática da regra antiga, que não são detectados por este verificador, portanto revise seu texto.</p>
 
-		<?
-			if ($adsense) {
-				require("ads-twins.html"); 
-			} else {
-				echo '<h1><u>/!\</u> ADSENSE DESLIGADO <u>/!\</u></h1>';
-			}
-		?>
-		
 		<hr>
 
 	<?php else: ?>

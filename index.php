@@ -109,15 +109,6 @@ links:
 
 <div id="intro">
 
-<?
-	if ($adsense) {
-		// require("ads-box-image.html"); 
-		require("ads-box-336.html"); 
-	} else {
-		echo '<h1><u>/!\</u> ADSENSE DESLIGADO <u>/!\</u></h1>';
-	}
-?>
-
 <h2>Bem-vindo(a)!</h2>
 
 <p>Desde 1º de janeiro de 2009 entrou em vigor no Brasil a nova grafia do português, definida pelo Acordo Ortográfico de 1990. O trema foi extinto, algumas palavras perderam acentos e as regras do hífen mudaram.</p>
@@ -148,14 +139,6 @@ links:
 		<p>Seu texto está 100% correto segundo a <a href="/testes">bateria de testes</a> das novas regras do <a href="/acordo">Acordo Ortográfico</a>.</p>
 
 		<p>Mas lembre-se que ainda podem existir erros de ortografia e gramática da regra antiga, que não são detectados por este verificador, portanto revise seu texto.</p>
-
-		<?
-			if ($adsense) {
-				require("ads-twins.html"); 
-			} else {
-				echo '<h1><u>/!\</u> ADSENSE DESLIGADO <u>/!\</u></h1>';
-			}
-		?>
 
 		<hr>
 
@@ -209,14 +192,6 @@ links:
 
 <?php if (!$texto): ?>
 <hr>
-
-<?
-	if ($adsense) {
-		require("ads-box-336-image.html"); 
-	} else {
-		echo '<h1><u>/!\</u> ADSENSE DESLIGADO <u>/!\</u></h1>';
-	}
-?>
 
 <h2>Aprenda lendo:</h2>
 
