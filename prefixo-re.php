@@ -11,7 +11,6 @@ require("header.php");
 // ..........................................................................
 
 echo "<h2>$content_title</h2>\n\n";
-echo $retweet."\n";
 ?>
 
 <p>O Acordo Ortográfico dita que deve-se usar o hífen quando o prefixo termina em vogal e a palavra seguinte inicia-se com a mesma vogal. É o caso de <b>r<u>e</u>-<u>e</u>screver</b>.</p>

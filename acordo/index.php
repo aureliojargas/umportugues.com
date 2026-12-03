@@ -68,7 +68,6 @@
 	} else {
 		// index page
 		echo "<h2>Texto oficial do Acordo Ortográfico de 1990</h2>\n\n";
-		echo $retweet."\n\n";
 	}
 
 	// Nav

@@ -11,7 +11,6 @@ require("header.php");
 // ..........................................................................
 
 echo "<h2>$content_title</h2>\n\n";
-echo $retweet."\n";
 ?>
 
 <p>O Acordo Ortográfico retirou o acento agudo das paroxítonas com ditongos abertos ÉI, então <b>Meier</b> não leva acento.</p>

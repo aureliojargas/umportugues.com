@@ -23,10 +23,7 @@ $texto_duvidas = 'destróier / destroier\nMéier / Meier\npara-lamas / paralamas
 $email = 'contato@umportugues.com';
 $email_encoded = '&#x63;&#x6F;&#x6E;&#x74;&#x61;&#x74;&#x6F;&#x40;&#x75;&#x6D;&#x70;&#x6F;&#x72;&#x74;&#x75;&#x67;&#x75;&#x65;&#x73;&#x2E;&#x63;&#x6F;&#x6D;';
 $link_contato = "<a href=\"mailto:$email_encoded\">$email_encoded</a>";
-$twitter = 'http://twitter.com/UmPortugues';
 
 $volp = 'No Brasil, a grafia oficial das palavras é definida pela Academia Brasileira de Letras no <a href="http://www.academia.org.br/abl/cgi/cgilua.exe/sys/start.htm?sid=19">Vocabulário Ortográfico da Língua Portuguesa</a> (VOLP). Em sua 5ª edição (2009), ele foi atualizado conforme as novas regras do Acordo Ortográfico.';
-
-$retweet = '<div class="retweet"><script type="text/javascript" src="http://tweetmeme.com/i/scripts/button.js"></script></div>';
 
 ?>

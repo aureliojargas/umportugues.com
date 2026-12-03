@@ -11,7 +11,6 @@ require("header.php");
 // ..........................................................................
 
 echo "<h2>$content_title</h2>\n\n";
-echo $retweet."\n";
 ?>
 
 <p>Segundo a regra antiga, as locuções adverbiais de modo compostas com duas palavras repetidas não são hifenizadas. Exemplos: corpo a corpo, dia a dia, face a face, passo a passo.</p>

@@ -55,7 +55,6 @@
 	<br>
 	Contato:
 	<a href="mailto:<?=$email_encoded?>">e-mail</a>,
-	<!-- <a href="<?=$twitter?>">twitter</a>, -->
 	<a href="http://aurelio.net/blog/2009/02/02/site-do-acordo-ortografico/">blog</a>
 </div>
 

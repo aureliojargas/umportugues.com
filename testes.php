@@ -16,7 +16,6 @@ $lixo = grifa(''); # load $regras
 // ..........................................................................
 
 echo "<h2>$content_title</h2>\n\n";
-echo "$retweet\n";
 ?>
 
 <p>Aqui está a lista completa das <? echo count($regras); ?> regras que compõem a bateria de testes do verificador do site UmPortugues.com. Essa listagem também serve como um resumo das mudanças trazidas pelo Acordo Ortográfico.</p>
@@ -37,7 +36,7 @@ foreach ($regras as $number => $text) {
 echo "</ol>";
 ?>
 
-<p>Mais testes serão adicionados quando necessário. Você pode acompanhar pelo Twitter: <a href="<?=$twitter?>">@UmPortugues</a>.</p>
+<p>Mais testes serão adicionados quando necessário.</p>
 <p>Não há garantia de que o resultado seja 100% preciso, portanto revise seu texto.</p>
 <p>Sugestões de melhorias são bem-vindas, mande para <?= $link_contato ?>.</p>
 
@@ -96,10 +95,8 @@ O autor deste site não se responsabiliza pelo uso destas informações  -->
 <!-- 05/10/2010: Adicionado favicon e meta-description (obrigado André Dias) -->
 <!-- 05/10/2010: =30 adicionado teste para "autoretrato" -->
 <li><i>05/10/2010</i> Melhorado teste #5 (I e U tônicos), que marcava "genuíno" incorretamente (obrigado Giseli Ramos)</li>
+<!-- 23/02/2025: Removi a conta do Twitter: @UmPortugues -->
 <li><i>04/12/2026</i> Removidos todos os anúncios do site</li>
-
-
-<li><a href="<?=$twitter?>">Acompanhe ao vivo</a></li>
 </ul>
 
 

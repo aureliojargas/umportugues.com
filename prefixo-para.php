@@ -11,7 +11,6 @@ require("header.php");
 // ..........................................................................
 
 echo "<h2>$content_title</h2>\n\n";
-echo $retweet."\n";
 ?>
 
 <p>O Acordo Ortográfico retirou o hífen de para-quedas e para-quedista com a justificativa de que a noção de composição do termo já foi perdida.</p>

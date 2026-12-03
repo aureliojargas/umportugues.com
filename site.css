@@ -100,10 +100,6 @@ p.back {
 	font-style:normal;
 	font-size:85%;
 }
-#contents .retweet {
-	float:right;
-	padding-left:10px;
-}
 #contents a.plain {
 	color:black;
 	text-decoration:none;
