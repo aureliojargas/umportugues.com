@@ -41,8 +41,3 @@ ExpiresByType text/x-javascript "access 1 week"
 # SetOutputFilter DEFLATE
 # </FilesMatch>
 # </IfModule>
-
-
-RewriteEngine on
-RewriteBase /
-RewriteRule ^testes/?$           testes.php
