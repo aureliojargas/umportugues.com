@@ -46,8 +46,3 @@ ExpiresByType text/x-javascript "access 1 week"
 RewriteEngine on
 RewriteBase /
 RewriteRule ^testes/?$           testes.php
-RewriteRule ^destroier/?$        destroier.php
-RewriteRule ^meier/?$            meier.php
-RewriteRule ^prefixo-para/?$     prefixo-para.php
-RewriteRule ^prefixo-re/?$       prefixo-re.php
-RewriteRule ^dia-a-dia/?$        dia-a-dia.php
