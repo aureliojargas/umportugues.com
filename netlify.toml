@@ -1,0 +1,5 @@
+# Deploy configuration for Netlify
+# https://docs.netlify.com/build/configure-builds/file-based-configuration/
+
+build.publish = "/"
+build.processing.html.pretty_urls = true  # no .html in the URLs

@@ -1,0 +1,58 @@
+# Site redirects (Netlify syntax)
+# https://docs.netlify.com/manage/routing/redirects/overview/
+#
+# - The optional trailing slash in URLs is handled by Netlify.
+# - Hiding the .html extension is configured in netlify.toml.
+
+# /acordo aliases (rewrite to a static HTML page keeping the URL)
+/acordo/alfabeto          /acordo/base-i.html      200
+/acordo/h                 /acordo/base-ii.html     200
+/acordo/grafema           /acordo/base-iii.html    200
+/acordo/grafemas          /acordo/base-iii.html    200
+/acordo/sequencia         /acordo/base-iv.html     200
+/acordo/sequencias        /acordo/base-iv.html     200
+/acordo/atona             /acordo/base-v.html      200
+/acordo/atonas            /acordo/base-v.html      200
+/acordo/nasais            /acordo/base-vi.html     200
+/acordo/nasal             /acordo/base-vi.html     200
+/acordo/ditongo           /acordo/base-vii.html    200
+/acordo/ditongos          /acordo/base-vii.html    200
+/acordo/oxitona           /acordo/base-viii.html   200
+/acordo/oxitonas          /acordo/base-viii.html   200
+/acordo/paroxitona        /acordo/base-ix.html     200
+/acordo/paroxitonas       /acordo/base-ix.html     200
+/acordo/tonica            /acordo/base-x.html      200
+/acordo/tonicas           /acordo/base-x.html      200
+/acordo/proparoxitona     /acordo/base-xi.html     200
+/acordo/proparoxitonas    /acordo/base-xi.html     200
+/acordo/grave             /acordo/base-xii.html    200
+/acordo/derivada          /acordo/base-xiii.html   200
+/acordo/derivadas         /acordo/base-xiii.html   200
+/acordo/trema             /acordo/base-xiv.html    200
+/acordo/composto          /acordo/base-xv.html     200
+/acordo/compostos         /acordo/base-xv.html     200
+/acordo/locucao           /acordo/base-xv.html     200
+/acordo/locucoes          /acordo/base-xv.html     200
+/acordo/encadeamento      /acordo/base-xv.html     200
+/acordo/encadeamentos     /acordo/base-xv.html     200
+/acordo/prefixo           /acordo/base-xvi.html    200
+/acordo/prefixos          /acordo/base-xvi.html    200
+/acordo/sufixo            /acordo/base-xvi.html    200
+/acordo/sufixos           /acordo/base-xvi.html    200
+/acordo/recomposicao      /acordo/base-xvi.html    200
+/acordo/enclise           /acordo/base-xvii.html   200
+/acordo/tmese             /acordo/base-xvii.html   200
+/acordo/haver             /acordo/base-xvii.html   200
+/acordo/apostrofo         /acordo/base-xviii.html  200
+/acordo/minuscula         /acordo/base-xix.html    200
+/acordo/minusculas        /acordo/base-xix.html    200
+/acordo/maiuscula         /acordo/base-xix.html    200
+/acordo/maiusculas        /acordo/base-xix.html    200
+/acordo/divisao           /acordo/base-xx.html     200
+/acordo/silaba            /acordo/base-xx.html     200
+/acordo/silabas           /acordo/base-xx.html     200
+/acordo/assinatura        /acordo/base-xxi.html    200
+/acordo/assinaturas       /acordo/base-xxi.html    200
+/acordo/firma             /acordo/base-xxi.html    200
+/acordo/firmas            /acordo/base-xxi.html    200
+
