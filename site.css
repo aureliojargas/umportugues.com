@@ -70,10 +70,10 @@ hr {
 #header a,
 #footer a {
 	color:white;
-	text-decoration:none;
 }
 #header a {
 	display:block;
+	text-decoration:none;
 }
 #footer a:hover {
 	color:black;
@@ -232,7 +232,7 @@ ul.nav li {
 /*#footer { padding:2px 5px; text-align:right; }*/
 
 /* FOOTER TAB */
-#footer { margin-top:-5px; max-width:22em; padding:0 0 5px 0; text-align:center; float:right; line-height:130%; }
+#footer { margin-top:-5px; max-width:25em; padding:15px 0 20px 0; text-align:center; float:right; line-height:120%; }
 
 /*--------------------------------------------------------------------------*/
 
