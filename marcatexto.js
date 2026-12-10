@@ -92,6 +92,16 @@ MUDOU br/pt: sob-r* - sobr*
         "destróier / destroier\nMéier / Meier\npara-lamas / paralamas\nreescrever / re-escrever\ndia-a-dia / dia a dia"
     };
 
+
+    /*
+    Falhas no "esperadas" no resultado do debug:
+
+        =30: georeferência
+        =33: mal-me-quer sem-fim
+        =38: pára-quedas pára-quedista
+        =92: pára-*
+        =OK: não-interativo não-existentes
+    */
     const TEXTO_DEBUG = `
 (=18) TREMA: agüentar argüição argüir ambigüidades antiqüíssimo bilíngüe cinqüenta conseqüência delinqüente delinqüir eloqüente ensangüentado eqüestre enxágüe freqüente iniqüidade lingüeta lingüiça lingüística pingüim qüinqüênio sagüi seqüestro subseqüente tranqüilo !! aguentar arguição arguir ambiguidades antiquíssimo bilíngue cinquenta consequência delinquente delinquir eloquente ensanguentado equestre enxágue frequente iniquidade lingueta linguiça linguística pinguim quinquênio sagui sequestro subsequente tranquilo / Müeller mülleriano Hübner
 
